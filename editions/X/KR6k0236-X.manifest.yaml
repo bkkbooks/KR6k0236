@@ -1,0 +1,218 @@
+canonical_identifier: bkk:krp/KR6k0236/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0236/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 比丘尼受戒錄
+  identifiers:
+    krp: KR6k0236
+    cbeta: X60n1132
+    cbeta_old_id: X60n1132
+    authorityid: CA0000299
+    json_key: X1132
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X60/X60n1132.xml
+    old_id: X60n1132
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0236_000-X.yaml, hash: 'sha256:b47814c647bab3c9afa4ed7bff1225032baa2b0caa6e4a03e4830c72fe0280d3'}
+  - {seq: 1, filename: KR6k0236_001-X.yaml, hash: 'sha256:57c5d19a488f0dc799c1724f59f4f4c0cfd3f4fa2138ea7633934e5b410cecd4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0236_000-X.markers.yaml, hash: 'sha256:e1daed70cae79b5df87736d0908c63a78ca2cbc5a9b76a164bfab54db613cbed'}
+  - {seq: 1, role: markers, filename: assets/KR6k0236_001-X.markers.yaml, hash: 'sha256:e059ec9e11418287c74d8e84eb96ca0de05f65e4b98571ca37e14b5211224681'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 3156
+  label: 比丘尼受戒錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-1
+    span:
+    - body
+    - 1388
+    - 1388
+  label: 布薩法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-2
+    span:
+    - body
+    - 1435
+    - 1435
+  label: 對首說戒法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-3
+    span:
+    - body
+    - 1506
+    - 1506
+  label: 心念說戒法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-4
+    span:
+    - body
+    - 1541
+    - 1541
+  label: 對首安居法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-5
+    span:
+    - body
+    - 1637
+    - 1637
+  label: 心念安居法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-6
+    span:
+    - body
+    - 1675
+    - 1675
+  label: 對首受日法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-7
+    span:
+    - body
+    - 1779
+    - 1779
+  label: 對首自恣法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-8
+    span:
+    - body
+    - 1863
+    - 1863
+  label: 心念自恣法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-9
+    span:
+    - body
+    - 1896
+    - 1896
+  label: 受五衣法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-10
+    span:
+    - body
+    - 2160
+    - 2160
+  label: 受尼師壇法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-11
+    span:
+    - body
+    - 2190
+    - 2190
+  label: 受鉢法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-12
+    span:
+    - body
+    - 2216
+    - 2216
+  label: 受十六枚器法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-13
+    span:
+    - body
+    - 2295
+    - 2295
+  label: 受非時藥
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-14
+    span:
+    - body
+    - 2375
+    - 2375
+  label: 受七日藥
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-15
+    span:
+    - body
+    - 2443
+    - 2443
+  label: 受盡形壽藥
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-16
+    span:
+    - body
+    - 2506
+    - 2506
+  label: 淨施法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-17
+    span:
+    - body
+    - 2574
+    - 2574
+  label: 展轉淨施法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0236_X_001-mulu-18
+    span:
+    - body
+    - 2818
+    - 2818
+  label: 八不可過法
+  type: mulu
+  level: 1
+hash: sha256:0e9ae4977adbcf9209c7542b7b2fa56afeffd0db65c6ad6d9a2f0f0057ccd219
