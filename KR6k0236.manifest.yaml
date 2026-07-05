@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0236_000.yaml, hash: 'sha256:b47814c647bab3c9afa4ed7bff1225032baa2b0caa6e4a03e4830c72fe0280d3'}
-  - {seq: 1, filename: KR6k0236_001.yaml, hash: 'sha256:ddf9da1febcad2639cae9b0f4e28578843f7428f3e15b05ceaf5c8892539f0a5'}
+  - {seq: 1, filename: KR6k0236_001.yaml, hash: 'sha256:57c5d19a488f0dc799c1724f59f4f4c0cfd3f4fa2138ea7633934e5b410cecd4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0236_001.markers.yaml, hash: 'sha256:1cfc4fc7f6f5421e28c7c8e6f4f111b8663a3c594d675672cb4b175a25400ac0'}
+  - {seq: 0, role: markers, filename: assets/KR6k0236_000.markers.yaml, hash: 'sha256:71e06ff77a986570693d252129292192d7058d5c761cb7497a7910e71e18bfdc'}
+  - {seq: 1, role: markers, filename: assets/KR6k0236_001.markers.yaml, hash: 'sha256:7fa8d1ebfdb9b16a0eccd4469bbd13829e6b94b6942b2f10c1bd91695ef76b18'}
 table_of_contents:
 - ref:
     seq: 1
@@ -216,7 +217,4 @@ table_of_contents:
   label: 八不可過法
   type: mulu
   level: 1
-hash: sha256:1bbdf59aa327d0b4319ce4311a78f66e3e709bbf7c4bdaf81ed3e98566a0e787
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7a7d48b66de688bb4557e4ee904e93fe713e47cc888ad596f81b2742ab7a8080
