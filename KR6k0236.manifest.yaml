@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0236/v1
 canonical_location: https://kanripo.org/bkk/KR6k0236/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 比丘尼受戒錄
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0236_000.yaml, hash: 'sha256:b47814c647bab3c9afa4ed7bff1225032baa2b0caa6e4a03e4830c72fe0280d3'}
-  - {seq: 1, filename: KR6k0236_001.yaml, hash: 'sha256:57c5d19a488f0dc799c1724f59f4f4c0cfd3f4fa2138ea7633934e5b410cecd4'}
+  - {seq: 1, filename: KR6k0236_001.yaml, hash: 'sha256:89b447369b78f600b6cbb4bd44cbb7fb2399f265684f5ecf1c88cd675ba87aab'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0236_000.markers.yaml, hash: 'sha256:71e06ff77a986570693d252129292192d7058d5c761cb7497a7910e71e18bfdc'}
-  - {seq: 1, role: markers, filename: assets/KR6k0236_001.markers.yaml, hash: 'sha256:7fa8d1ebfdb9b16a0eccd4469bbd13829e6b94b6942b2f10c1bd91695ef76b18'}
+  - {seq: 1, role: markers, filename: assets/KR6k0236_001.markers.yaml, hash: 'sha256:9b85cc11cbd8d6cc1f1111936db3a3dce85409ca80dc2581a70d06de605669a5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -217,4 +217,7 @@ table_of_contents:
   label: 八不可過法
   type: mulu
   level: 1
-hash: sha256:7a7d48b66de688bb4557e4ee904e93fe713e47cc888ad596f81b2742ab7a8080
+hash: sha256:1eab21466fdce2abb2426470b73448d3510a8205d30fe15cd5888ec059e42831
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
